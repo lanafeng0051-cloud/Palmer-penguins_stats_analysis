@@ -1,17 +1,12 @@
 # Palmer Penguins Statistical Analysis
-Course: Probability and Statistics, Koya University
-
-## Contributors
-| Member | Part |
-|---|---|
-| [Member 1] | Sima Saman|
-| [Member 2] | Lana yusif |
-| [Member 3] | Hanar Himdad |
-| [Member 4] | Hevi Raza|
-
-Data: https://github.com/allisonhorst/palmerpenguins
+Data: https://github.com/allisonhorst/palmerpenguins⁠ 
 
 ## Run
     pip install -r requirements.txt
     jupyter notebook analysis.ipynb
     streamlit run app.py
+## Group Members (4  Students )
+- Member 1: Sima Saman — EDA, Descriptive Statistics & Probability
+- Member 2: Lana Yusif — Inferential Statistics & Visualizations
+- Member 3: Hevi Raza — Interactive GUI (app.py) & Git Workflow
+- Member 4: Hanar Himdad— Final Report (PDF) & Presentation Slides
